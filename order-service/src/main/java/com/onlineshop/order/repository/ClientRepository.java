@@ -8,7 +8,7 @@ public interface ClientRepository extends JpaRepository<ClientEntity, Long> {
 
     boolean existsByEmailIgnoreCase(String email);
 
-    public default ClientEntity requireById(Long id) {
+    default ClientEntity requireById(Long id) {
         return findById(id).orElseThrow(() -> new ClientNotFoundException(id));
     }
 }

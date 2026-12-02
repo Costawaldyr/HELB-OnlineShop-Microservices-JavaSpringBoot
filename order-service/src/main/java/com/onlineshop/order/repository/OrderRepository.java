@@ -11,7 +11,7 @@ public interface OrderRepository extends JpaRepository<OrderEntity, Long> {
 
     List<OrderEntity> findByClientId(Long clientId);
 
-    public default OrderEntity requireById(Long id) {
+    default OrderEntity requireById(Long id) {
         return findById(id).orElseThrow(() -> new OrderNotFoundException(id));
     }
 }

@@ -4,12 +4,14 @@ import com.onlineshop.order.dto.ClientDto;
 import com.onlineshop.order.service.ClientService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+@Tag(name = "Clients", description = "Client management API")
 @RestController
 @RequestMapping("/clients")
 public class ClientController {
