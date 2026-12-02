@@ -45,7 +45,7 @@ public class CategoryControllerTest {
 
     @BeforeEach
     public void setUp() {
-        // Exercise HTTP handling with a mocked categoryService.
+
         mockMvc = MockMvcBuilders.standaloneSetup(new CategoryController(categoryService))
                 .setControllerAdvice(new GlobalExceptionHandler())
                 .build();

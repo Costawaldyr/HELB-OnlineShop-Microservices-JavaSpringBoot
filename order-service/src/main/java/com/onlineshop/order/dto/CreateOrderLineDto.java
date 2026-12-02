@@ -1,4 +1,15 @@
 package com.onlineshop.order.dto;
 
-public record CreateOrderLineDto() {
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+
+public record CreateOrderLineDto(
+
+        @NotNull
+        @Positive
+        Long productId,
+
+        @Positive
+        int quantity
+) {
 }

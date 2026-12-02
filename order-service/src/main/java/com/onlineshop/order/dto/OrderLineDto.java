@@ -1,4 +1,12 @@
 package com.onlineshop.order.dto;
 
-public class OrderLineDto {
+
+import java.math.BigDecimal;
+
+public record OrderLineDto(
+        Long id,
+        Long productId,
+        int quantity,
+        BigDecimal unitPrice
+) {
 }

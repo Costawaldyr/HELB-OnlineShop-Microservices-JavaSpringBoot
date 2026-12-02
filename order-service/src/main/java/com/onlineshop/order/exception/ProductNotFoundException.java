@@ -1,4 +1,5 @@
 package com.onlineshop.order.exception;
 
-public class ProductNotFoundException {
+public class ProductNotFoundException extends RuntimeException {
+    public ProductNotFoundException(Long id) { super("Product not found: " + id); }
 }
