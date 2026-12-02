@@ -112,9 +112,6 @@ Each directory also contains `run.sh` and `test.sh`. The current `run.sh` launch
 
 Use IDs returned by your own requests; do not assume an ID starts at `1`. Request bodies and expected HTTP codes are in the [API guide](doc/API_GUIDE.md).
 
-## Project structure
-
-![Online Shop project structure](doc/images/online-shop-project-structure.svg)
 
 | Location | Contents |
 | --- | --- |
